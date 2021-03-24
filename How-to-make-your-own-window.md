@@ -3,7 +3,7 @@
 3. In the constructor, you can configure the window like this:
 `this.Text = "Sample Window";`
 `this.BackgroundColor = Color.ForestGreen;`
-4. To add the window to the desktop add this code into the desktop.cs constructor:
+4. To add the window to the desktop add this code into the startmenu.cs constructor:
 `AddApp(new SampleWindow());`
 Make sure to replace SampleWindow with your class name.
-5. Click run in visual studio and your new window should appear on the desktop.
+5. Click run in visual studio and your new window should appear on the startmenu.
